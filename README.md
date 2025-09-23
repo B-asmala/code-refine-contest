@@ -203,6 +203,8 @@ For more details look at system.excalidraw
 for saving in db we could mark this job as paid then a failure happens within the 3rd party service.
 - solution: use transactions so that updating the db and actually transfering the money becomes one atomic operation.
 
-
+### Contracts storage
+- Problem: how to prevent contract manipulation? normal signatures are easy to copy and therefore use illegally
+- solution: use cryptographic signatures, for example RSA and use private key for signing and public key for verifying. 
 
 
